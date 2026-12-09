@@ -1,0 +1,229 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Hopefull Jump - My Home</title>
+  <!--[if lt IE 9]>
+  <script src="js/html5shiv.js"></script>
+  <![endif]-->
+  <link rel="stylesheet" href="css/basic.css">
+  <link rel="stylesheet" href="css/vertical-nav.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <link rel="stylesheet" href="css/sparkle.css">
+  <script src="js/jquery-1.7.2.min.js"></script>
+  <script src="js/jquery-ui.min.js"></script>
+  <script src="js/main_jQuery.js"></script>
+  <script src="js/modernizr.js"></script><!-- vertical nav -->
+  <script src="js/main_ver_nav.js"></script><!-- vertical nav -->
+  <script src="js/jquery.circliful.min.js"></script><!-- skill -->
+  <script src="js/sparkle.jquery.js"></script><!--star twinkle-->
+</head>
+<body>
+  <!-- Header : start -->
+  <header>
+    <h1 class="hidden">My home</h1>
+    <p class="allmenu"><img src="images/allmenu.png" alt=""></p>
+    <nav class="cd-vertical-nav">
+      <h2 class="hidden">메인메뉴</h2>
+      <ul>
+        <li><a href="#section1" class="active"><span class="label">Intro</span></a></li>
+    		<li><a href="#section2"><span class="label">Portfolio</span></a></li>
+    		<li><a href="#section3"><span class="label">About Me</span></a></li>
+    		<li><a href="#section4"><span class="label">Skill</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Header : end -->
+  <!-- section1 인트로 : start -->
+  <section id="section1" class="cd-section">
+    <h2 class="hidden">메인타이틀</h2>
+    <div class="starMove"><img src="images/bg_star.png"></div>
+    <div class="moon"></div>
+    <div id="rocket" class="img-responsive"><img src="images/img_rocket.png" alt=""></div>
+    <!-- <div type="button" class="btn"></div> -->
+    <div type="button" class="btn"></div>
+    <div id="tMinus"></div>
+    <div class="cloud"></div>
+    <div class="text">
+      <b>I am Dreamer</b>
+      <p>Hopefull Jump. Designer</p>
+    </div>
+  </section>
+  <script>
+    //반짝이는 별
+    $('#section1').sparkle({ size: 20 }).sparkle({
+        delay: 100,
+        pause: 100,
+        size: 10
+    });
+    $('#section1').sparkle({ size: 30 }).sparkle({
+        delay: 200,
+        pause: 100,
+        size: 15
+    });
+    $('#section1').sparkle({ size: 20 }).sparkle({
+        delay: 300,
+        pause: 200,
+        size: 20
+    });
+    $('#section1').sparkle({ size: 30 }).sparkle({
+        delay: 400,
+        pause: 100,
+        size: 15
+    });
+    $('#section1').sparkle({ size: 20 }).sparkle({
+        delay: 500,
+        pause: 200,
+        size: 15
+    });
+  </script>
+  <!-- section1 인트로 : end -->
+  <!-- section2 포트폴리오 : start -->
+  <section id="section2" class="cd-section">
+    <h2>portfolio</h2>
+    <ul class="portfolio container">
+      <!-- 대아티아이 -->
+      <li>
+        <div class="shape">
+        	<a href="#" class="overlay round"></a>
+        	<div class="details">
+        		<span class="heading">Website Design(반응형)</span>
+        		<p>http://dojjin00.dothome.co.kr</p>
+        		<a href="http://dojjin00.dothome.co.kr" target="_blank" class="button">VIEW</a>
+        	</div>
+        	<div class="bg"></div>
+        	<div class="base">
+        		<img src="images/thumb1.png" alt="대아티아이 사이트 리뉴얼">
+        	</div>
+        </div>
+      </li>
+      <!-- 팜누리 -->
+      <li>
+        <div class="shape">
+        	<a href="#" class="overlay round"></a>
+        	<div class="details">
+        		<span class="heading">Website Design</span>
+        		<p>http://nuri00.dothome.co.kr</p>
+        		<a href="http://nuri00.dothome.co.kr" target="_blank" class="button">VIEW</a>
+        	</div>
+        	<div class="bg"></div>
+        	<div class="base">
+        		<img src="images/thumb2.png" alt="팜스테이 사이트 리뉴얼">
+        	</div>
+        </div>
+      </li>
+      <!-- 아이슬란드 -->
+      <li>
+        <div class="shape">
+        	<a href="#" class="overlay round"></a>
+        	<div class="details">
+        		<span class="heading">Editorial Design</span>
+        		<p>이벤트팝업</p>
+        		<a href="iceland.pdf" target="_blank" class="button">VIEW</a>
+        	</div>
+        	<div class="bg"></div>
+        	<div class="base">
+        		<img src="images/thumb3.png" alt="아이슬란드 여행 편집디자인">
+        	</div>
+        </div>
+      </li>
+      <!-- 로고 -->
+      <li>
+        <div class="shape">
+        	<a href="#" class="overlay round"></a>
+        	<div class="details">
+        		<span class="heading">Graphic Design</span>
+        		<p>개인로고</p>
+        		<a href="logo.pdf" target="_blank" class="button">VIEW</a>
+        	</div>
+        	<div class="bg"></div>
+        	<div class="base">
+        		<img src="images/thumb4.png" alt="퇴계원고등학교 홈페이지 디자인">
+        	</div>
+        </div>
+      </li>
+      <!-- 퇴계원고 -->
+      <li>
+        <div class="shape">
+        	<a href="#" class="overlay round"></a>
+        	<div class="details">
+        		<span class="heading">Website Design</span>
+        		<p>http://www.toegyewon.hs.kr/</p>
+        		<a href="http://www.toegyewon.hs.kr/" target="_blank" class="button">VIEW</a>
+        	</div>
+        	<div class="bg"></div>
+        	<div class="base">
+        		<img src="images/thumb5.png" alt="퇴계원고등학교">
+        	</div>
+        </div>
+      </li>
+      <!-- 전인기독학교 -->
+      <li>
+        <div class="shape">
+        	<a href="#" class="overlay round"></a>
+        	<div class="details">
+        		<span class="heading">Website Design</span>
+        		<p>http://www.wpca.or.kr/</p>
+        		<a href="http://www.wpca.or.kr/" target="_blank" class="button">VIEW</a>
+        	</div>
+        	<div class="bg"></div>
+        	<div class="base">
+        		<img src="images/thumb6.png" alt="전인기독학교">
+        	</div>
+        </div>
+      </li>
+    </ul>
+  </section>
+  <!-- section2 포트폴리오 : end -->
+  <!-- section3 소개 : start -->
+  <section id="section3" class="cd-section">
+    <h2>about me</h2>
+    <div class="profile_area">
+      <!-- <img src="images/mypic.png" alt="내사진"> -->
+      <div class="profile">
+        <b>꿈을꾸고 실현하는 디자이너 ‘도희진’입니다.</b>
+        <p>디자인에 대한 지치지 않는 열정으로 무엇이든 배우려는 적극적인 자세로<br>모두가 만족하는 디자이너가 되겠습니다.</p>
+        <ul>
+          <li>Profile</li>
+          <li>이름 : 도희진</li>
+          <li>생년월일 : 1984.08.25</li>
+          <li>연락처 : 010-1234-1234</li>
+          <li>이메일 : heejini1212@naver.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="experience">
+      <img src="images/experience.png" alt="">
+    </div>
+  </section>
+  <!-- section3 소개 : end -->
+  <!-- section4 스킬 : start -->
+  <section id="section4" class="cd-section">
+    <h2>skill</h2>
+    <div class="program container">
+      <div>
+        <b class="photoshop"></b>
+        <p>Photoshop</p>
+      </div>
+      <div>
+        <b class="illust"></b>
+        <p>Illustrator</p>
+      </div>
+      <div>
+        <b class="coding"></b>
+        <p>HTML5/CSS3</p>
+      </div>
+      <div>
+        <b class="jquery"></b>
+        <p>jQuery</p>
+      </div>
+    </div>
+  </section>
+  <!-- section4 스킬 : end -->
+  <footer id="footer">
+    <small>Copyright &copy; All Right Reserved.</small>
+  </footer>
+</body>
+</html>
